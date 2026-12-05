@@ -82,15 +82,15 @@ export function CibilEmiGuideSection() {
           <div className="max-w-2xl">
             <p className="flex items-center gap-1.5 font-display text-xs font-semibold uppercase tracking-wider text-accent-300">
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-              Recommended reading
+              Further reading
             </p>
             <h3 className="mt-1.5 font-display text-xl font-bold sm:text-2xl">
               Want better loan interest rates before you borrow?
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-brand-100">
-              Lenders decide rates and approval using your credit report. Read Credit Samadhaan&apos;s
-              practical guide on what moves your CIBIL score, how to fix errors across all 4
-              bureaus, and realistic timelines.
+              Lenders set loan rates and approvals based on your credit report. The readiness notes
+              on this page draw on Credit Samadhaan&apos;s guide covering on-time EMIs, checking
+              all 4 bureau reports for errors, and realistic score improvement timelines.
             </p>
           </div>
           <a

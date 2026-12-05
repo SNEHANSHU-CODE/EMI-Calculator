@@ -1,6 +1,6 @@
-# Simple Loan EMI Calculator (Credit Samadhaan Sample Task)
+# Simple Loan EMI Calculator
 
-A fast, responsive Loan EMI Calculator built with **React**, **Tailwind CSS**, and **Lucide Icons**, designed in line with the editorial tone and visual identity of [Credit Samadhaan's CIBIL Score Improvement Guide](https://creditsamadhaan.com/guides/how-to-improve-cibil-score/).
+A fast, responsive Loan EMI Calculator built with **React**, **Tailwind CSS**, and **Lucide Icons**, inspired by the CIBIL health principles and plain-spoken clarity of [this CIBIL score guide](https://creditsamadhaan.com/guides/how-to-improve-cibil-score/).
 
 ## Features
 

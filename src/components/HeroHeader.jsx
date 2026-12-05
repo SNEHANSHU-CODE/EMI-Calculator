@@ -18,29 +18,7 @@ export function HeroHeader() {
       <div className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
         <nav aria-label="Breadcrumb" className="mb-4 text-sm text-brand-200">
           <ol className="flex flex-wrap items-center gap-1.5">
-            <li>
-              <a
-                href="https://creditsamadhaan.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition hover:text-white"
-              >
-                Home
-              </a>
-            </li>
-            <li aria-hidden="true">
-              <ChevronRight className="h-3.5 w-3.5 text-brand-300" />
-            </li>
-            <li>
-              <a
-                href="https://creditsamadhaan.com/calculator/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition hover:text-white"
-              >
-                Calculators
-              </a>
-            </li>
+            <li>Tools</li>
             <li aria-hidden="true">
               <ChevronRight className="h-3.5 w-3.5 text-brand-300" />
             </li>

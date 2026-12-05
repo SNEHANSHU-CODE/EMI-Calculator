@@ -1,4 +1,4 @@
-import { Calculator, ExternalLink, ShieldCheck } from 'lucide-react';
+import { BookOpen, Calculator, ShieldCheck } from 'lucide-react';
 
 export function Navbar() {
   return (
@@ -13,10 +13,10 @@ export function Navbar() {
           </span>
           <span className="leading-tight">
             <span className="block font-display text-base font-bold tracking-tight text-brand-900 sm:text-lg">
-              Credit Samadhaan
+              Loan EMI Calculator
             </span>
             <span className="block text-[11px] font-medium text-neutral-500">
-              EMI &amp; Credit Health Tool
+              EMI &amp; Credit Health Planner
             </span>
           </span>
         </a>
@@ -27,13 +27,11 @@ export function Navbar() {
             Instant &amp; Free · No Sign-up
           </span>
           <a
-            href="https://creditsamadhaan.com/guides/how-to-improve-cibil-score/"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#cibil-guide-heading"
             className="inline-flex items-center gap-1.5 rounded-full px-4 py-2 font-display text-xs font-semibold text-brand-700 ring-1 ring-brand-300 transition hover:bg-brand-50 sm:text-sm"
           >
-            CIBIL Score Guide
-            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+            EMI &amp; CIBIL Tips
           </a>
         </div>
       </nav>

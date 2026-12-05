@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Poppins", "Open Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Credit Samadhaan Brand Navy / Cobalt */
+  --color-brand-50: #eef4fb;
+  --color-brand-100: #d9e5f5;
+  --color-brand-200: #b5cbea;
+  --color-brand-300: #87a9da;
+  --color-brand-400: #5482c5;
+  --color-brand-500: #3468b4;
+  --color-brand-600: #2457a3;
+  --color-brand-700: #1d4785;
+  --color-brand-800: #183a6b;
+  --color-brand-900: #142f56;
+  --color-brand-950: #0c1d38;
+
+  /* Credit Samadhaan Accent Emerald */
+  --color-accent-50: #ecf8f1;
+  --color-accent-100: #d2efdf;
+  --color-accent-200: #a6dfc0;
+  --color-accent-300: #6fca99;
+  --color-accent-400: #3fb376;
+  --color-accent-500: #25a163;
+  --color-accent-600: #1c8550;
+  --color-accent-700: #186a42;
+  --color-accent-800: #155437;
+  --color-accent-900: #12452e;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  /* Prevent ugly layout jumps when numbers update live */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom accessible range slider styled to match brand-600 */
+input[type="range"].emi-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 0.45rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  outline: none;
+}
+
+input[type="range"].emi-slider:focus-visible {
+  box-shadow: 0 0 0 3px rgba(36, 87, 163, 0.25);
+}
+
+input[type="range"].emi-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--color-brand-600);
+  box-shadow: 0 1px 4px rgba(12, 29, 56, 0.25);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+input[type="range"].emi-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  border-color: var(--color-brand-700);
+}
+
+input[type="range"].emi-slider::-moz-range-thumb {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 3px solid var(--color-brand-600);
+  box-shadow: 0 1px 4px rgba(12, 29, 56, 0.25);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+input[type="range"].emi-slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  border-color: var(--color-brand-700);
+}

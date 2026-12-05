@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment & Vercel
+.env
+.env.*
+.vercel
+
+# Logs & editors
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
